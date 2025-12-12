@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import "./Weather.css"
 
 const Weather = () => {
   const [city, setCity] = useState("");
